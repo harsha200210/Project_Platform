@@ -1,0 +1,9 @@
+[submodule "config-server"]
+	path = config-server
+	url = https://github.com/harsha200210/Config_Server.git
+[submodule "service-registry"]
+	path = service-registry
+	url = https://github.com/harsha200210/Service_Registry.git
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/harsha200210/Api_Gateway.git
